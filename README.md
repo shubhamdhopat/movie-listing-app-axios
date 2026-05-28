@@ -1,16 +1,86 @@
-# React + Vite
+# 🎬 Movie Listing App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React movie listing application built using **React.js**, **Axios**, and external movie APIs.
+Search and explore movies with a clean UI and fast API fetching.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search movies instantly
+* 🎥 Display movie posters, titles & details
+* ⚡ Fast API fetching using Axios
+* 📱 Responsive UI
+* 🎨 Clean and modern design
+* ♻️ Reusable React components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React.js**
+* **Axios**
+* **CSS3**
+* **Movie API**
+
+---
+
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/shubhamdhopat/movie-listing-app-axios.git
+```
+
+Navigate to project folder:
+
+```bash
+cd movie-listing-app-axios
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Preview
+
+<img width="1448" height="868" alt="Screenshot 2026-05-29 at 3 02 27 AM" src="https://github.com/user-attachments/assets/40b7c1c8-535c-44ea-89d8-3ca4aa7c94d0" />
+
+
+---
+
+## 📚 What I Learned
+
+* API fetching with Axios
+* React component structure
+* Props & state management
+* Conditional rendering
+* Handling asynchronous data
+* Responsive UI design
+
+---
+
+
+## 👨‍💻 Author
+
+### Shubham Dhopat
+
+* GitHub: https://github.com/shubhamdhopat
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
